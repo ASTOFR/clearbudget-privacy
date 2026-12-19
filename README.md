@@ -1,18 +1,16 @@
 # ClearBudget
 
-**ClearBudget** est une application de gestion financière personnelle pour Windows, conçue pour vous offrir une vue claire sur votre argent avec un design premium, tout en garantissant une confidentialité totale.
+Application Windows de suivi de budget : votre solde réel aujourd'hui, ce qu'il reste à payer ce mois-ci et ce qu'il vous restera à la fin du mois.
 
-## 🚀 Fonctionnalités Principales
-- **100% Local et Sans Abonnement :** Vos données restent sur votre ordinateur. Pas de cloud, pas d'abonnement.
-- **Sécurité de Grade Militaire :** Vos comptes sont protégés par un chiffrement AES-256-GCM.
-- **Design Premium :** Interface moderne, claire et intuitive (Glassmorphism, Dark/Light Mode).
-- **Conseiller IA Local :** Intégration possible avec Ollama pour des bilans financiers intelligents, générés directement sur votre machine.
+- Saisie de vos opérations et de vos charges fixes, sur un ou plusieurs comptes
+- Repérage des prélèvements dont le montant change
+- Page Épargne
+- 8 langues
+- Aucune connexion à votre banque, aucun compte à créer : vos données restent dans `Documents\ClearBudget` sur votre ordinateur
+- Chiffrement AES-256-GCM **si vous définissez un mot de passe** ; sans mot de passe, le fichier est lisible en clair
 
-## 🔒 Confidentialité ("Privacy by Design")
-Nous avons conçu ClearBudget avec la conviction que vos finances ne regardent que vous. L'application n'inclut aucun tracker et n'envoie **aucune donnée** sur Internet.
-
-## 💻 Installation
-Téléchargez la dernière version depuis la section [Releases](https://github.com/votre-compte/clearbudget/releases) ou retrouvez l'application prochainement sur le **Microsoft Store**.
+[ClearBudget sur le Microsoft Store](https://apps.microsoft.com/detail/9N9BWCXTHRT3) · [Politique de confidentialité](https://astofr.github.io/clearbudget-privacy/privacy-policy.html)
 
 ---
-*ClearBudget Team - 2026*
+
+Windows budgeting app: your real balance today, what is still to be paid this month, and what will be left at month end. Enter your transactions and fixed charges on one or several accounts. No bank connection and no account to create: your data stays on your computer, encrypted with AES-256-GCM if you set a password. 8 languages.
